@@ -37,4 +37,4 @@ This repository contains a simple Python script for basic text preprocessing tas
 Run the script directly to see example outputs:
 
 ```bash
-python text_preprocessing.py
+python3 text_preprocessing.py
